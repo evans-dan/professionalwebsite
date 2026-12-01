@@ -1,0 +1,44 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Dan Evans",
+    "section": "",
+    "text": "Graduate Student in Medical Genetics\nUniversity of British Columbia"
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Dan Evans",
+    "section": "Education",
+    "text": "Education\nB.Sc., Queen’s University | 2000"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site\n\n1 + 1\n\n[1] 2"
+  },
+  {
+    "objectID": "courses.html",
+    "href": "courses.html",
+    "title": "Courses",
+    "section": "",
+    "text": "CPSC423 - Natural Language Processing | Course catalogue\nSTAT545B - Exploratory Data Analysis II | Course website"
+  },
+  {
+    "objectID": "courses.html#current-courses-fall-2026",
+    "href": "courses.html#current-courses-fall-2026",
+    "title": "Courses",
+    "section": "",
+    "text": "CPSC423 - Natural Language Processing | Course catalogue\nSTAT545B - Exploratory Data Analysis II | Course website"
+  },
+  {
+    "objectID": "courses.html#previous-courses",
+    "href": "courses.html#previous-courses",
+    "title": "Courses",
+    "section": "Previous Courses",
+    "text": "Previous Courses\nSTAT545A - Exploratory Data Analysis (Fall 2026) | Course website\nMEDG530 - Human Genetics (Winter 2025) | Course syllabus\nMEDG520 - Advanced Human Molecular Genetics (Fall 2025) | Course Syllabus"
+  }
+]
