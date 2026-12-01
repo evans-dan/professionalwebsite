@@ -1,0 +1,18 @@
+---
+title: "Courses"
+date-modified: 2026-12-01
+---
+
+## Current Courses (Fall 2026)
+
+CPSC423 - Natural Language Processing | [Course catalogue](https://vancouver.calendar.ubc.ca/course-descriptions/courses/cpscv-423-natural-language-processing)
+
+STAT545B - Exploratory Data Analysis II | [Course website](https://ubc-stat.github.io/stat545/)
+
+## Previous Courses
+
+STAT545A - Exploratory Data Analysis (Fall 2026) | [Course website](https://ubc-stat.github.io/stat545/)
+
+MEDG530 - Human Genetics (Winter 2025) | [Course syllabus](https://med-fom-medgen.sites.olt.ubc.ca/files/2025/12/MEDG530_syllabus_2026_FINAL1.pdf)
+
+MEDG520 - Advanced Human Molecular Genetics (Fall 2025) | [Course Syllabus](https://med-fom-medgen.sites.olt.ubc.ca/files/2026/08/MEDG520-syllabus-2026W.pdf)

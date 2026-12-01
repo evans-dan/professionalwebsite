@@ -3,11 +3,19 @@ project:
   output-dir: docs
 
 website:
-  title: "professionalwebsite"
+  title: "Dan Evans"
   navbar:
+    background: primary
+    search: true
     left:
       - href: index.qmd
         text: Home
+      - CV.qmd
+      - courses.qmd
+    right:
+      - href: https://www.github.com/evans-dan
+        text: GitHub
+        icon: github
 
 format:
   html:

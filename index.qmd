@@ -1,11 +1,18 @@
 ---
-title: "professionalwebsite"
+title: "Dan Evans"
+about:
+  template: jolla
+  image: images/avatar.png
+  links:
+    - icon: github
+      text: Github
+      href: https://github.com/evans-dan
 ---
 
-This is a Quarto website.
+Graduate Student in Medical Genetics
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+University of British Columbia
 
-```{r}
-1 + 1
-```
+## Education
+
+B.Sc., Queen's University \| 2000
