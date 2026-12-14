@@ -1,6 +1,6 @@
 ---
 title: "CV"
-date-modified: 2026-12-01
+date-modified: 2026-12-14
 ---
 # Daniel Evans
 
@@ -19,23 +19,24 @@ date-modified: 2026-12-01
 ### BC Children’s Hospital Research Institute, Vancouver BC — Team Lead, Programming
 
 September 2020 - PRESENT
+
 * Software Development Project Management - project intake and initiation; re-architecture of software systems; legacy software migration; software development stack assessment; production software upgrades; integration and assessment of gAI into pipelines for both project- and compliance-based projects.
 * Capacity planning and systems analysis for enterprise data capture, application and database design
 * Staff supervision - daily management, performance reviews, goal setting, recruiting
 * Development, implementation, and maintenance of internal policies and procedures
 
-
 ### Neurocode Laboratories, Inc, Vancouver BC — Chief Information Officer
 
 January 2017 - December 2018
+
 * Managed the computation and informatics needs of the first laboratory in British Columbia accredited to offer whole exome sequencing as provincially reimbursable front-line diagnostic test for seizure disorders
 * Achieved DAP accreditation (Provincial clinical laboratory certification)
 *  Integrated the DRAGEN (Illumina, Inc.) high-performance analytical hardware into a verified analysis pipeline
 
-
 ### University of British Columbia, Vancouver BC — Bioscience IT Specialist
 
 February 2011 - August 2020
+
 * Software Development Project Management - neuroseq.ca
 * High-throughput sequencing analysis for pathogenic mutation and biomarker
 discovery with Whole Exome and Whole Genome sequencing data in seizure
@@ -55,13 +56,14 @@ with tandem mass spectrometry data
 ### B.C. Centre for Disease Control, Vancouver BC — Surveillance Analyst
 
 July 2006 - April 2007
+
 * Data verification and report generation for Epidemiology Services
 * Gathered and verified data for use in both research, publication, and public reporting
-
 
 ### Emory Genetics Laboratory, Emory University, Atlanta GA — Senior Desktop Consultant
 
 September 2003 - June 2006
+
 * Wrote and implemented policy during the initial CAP certification of EGL
 * Assisted in migration from a “homebrew” LIMS system to a commercial product
 * Developed, configured, and deployed Apache/MySQL/PHP software to assist the Newborn Screening Follow-up Program’s case tracking process from receipt through final resolution
