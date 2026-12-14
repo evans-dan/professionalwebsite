@@ -16,6 +16,8 @@ website:
       - href: https://www.github.com/evans-dan
         text: GitHub
         icon: github
+      - href:  https://www.ncbi.nlm.nih.gov/myncbi/daniel.evans.5/bibliography/public/
+        text: "![](images/pubmed-dark.png){height=20px}"
 
 format:
   html:
