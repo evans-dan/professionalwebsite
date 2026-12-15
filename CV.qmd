@@ -2,17 +2,18 @@
 title: "CV"
 date-modified: 2026-12-14
 ---
+
 # Daniel Evans
 
-[GitHub](https://github.com/evans-dan) - [ORCiD](https://orcid.org/my-orcid?orcid=0000-0002-8188-8667) - [ReserachGate](researchgate.net/profile/Daniel-Evans-19) - [LinkedIn](https://www.linkedin.com/in/evans-dan/)
+[GitHub](https://github.com/evans-dan) - [ORCiD](https://orcid.org/my-orcid?orcid=0000-0002-8188-8667) - [ReserachGate](https://researchgate.net/profile/Daniel-Evans-19) - [LinkedIn](https://www.linkedin.com/in/evans-dan/)
 
 ## Skills
 
-* Implementation of analytical pipelines in both research and clinically accredited environments, as well as achieving clinical accreditation (CAP/DAP)
-* Excellent communication across a wide range of audiences, strong team member in interdisciplinary groups of various educational backgrounds, contributor to novel gene and biomarker discovery
-* Analysis of human genome and proteome data, statistical analysis for research and publication, manuscript preparation, team leadership and strategic/project planning
-* Experience with UNIX/Linux, Perl, PHP, Python, SQL/RDBMS, MERLIN, plink, BEAGLE, GATK, samtools/bwa, EDA, REDCap, git, data preparation, machine learning, NLP
-* Software development project management, staff supervision experience in a Collective Agreement environment
+- Implementation of analytical pipelines in both research and clinically accredited environments, as well as achieving clinical accreditation (CAP/DAP)
+- Excellent communication across a wide range of audiences, strong team member in interdisciplinary groups of various educational backgrounds, contributor to novel gene and biomarker discovery
+- Analysis of human genome and proteome data, statistical analysis for research and publication, manuscript preparation, team leadership and strategic/project planning
+- Experience with UNIX/Linux, Perl, PHP, Python, SQL/RDBMS, MERLIN, plink, BEAGLE, GATK, samtools/bwa, EDA, REDCap, git, data preparation, machine learning, NLP
+- Software development project management, staff supervision experience in a Collective Agreement environment
 
 ## Employment
 
@@ -20,53 +21,44 @@ date-modified: 2026-12-14
 
 September 2020 - PRESENT
 
-* Software Development Project Management - project intake and initiation; re-architecture of software systems; legacy software migration; software development stack assessment; production software upgrades; integration and assessment of gAI into pipelines for both project- and compliance-based projects.
-* Capacity planning and systems analysis for enterprise data capture, application and database design
-* Staff supervision - daily management, performance reviews, goal setting, recruiting
-* Development, implementation, and maintenance of internal policies and procedures
+- Software Development Project Management - project intake and initiation; re-architecture of software systems; legacy software migration; software development stack assessment; production software upgrades; integration and assessment of gAI into pipelines for both project- and compliance-based projects.
+- Capacity planning and systems analysis for enterprise data capture, application and database design
+- Staff supervision - daily management, performance reviews, goal setting, recruiting
+- Development, implementation, and maintenance of internal policies and procedures
 
 ### Neurocode Laboratories, Inc, Vancouver BC — Chief Information Officer
 
 January 2017 - December 2018
 
-* Managed the computation and informatics needs of the first laboratory in British Columbia accredited to offer whole exome sequencing as provincially reimbursable front-line diagnostic test for seizure disorders
-* Achieved DAP accreditation (Provincial clinical laboratory certification)
-*  Integrated the DRAGEN (Illumina, Inc.) high-performance analytical hardware into a verified analysis pipeline
+- Managed the computation and informatics needs of the first laboratory in British Columbia accredited to offer whole exome sequencing as provincially reimbursable front-line diagnostic test for seizure disorders
+- Achieved DAP accreditation (Provincial clinical laboratory certification)
+- Integrated the DRAGEN (Illumina, Inc.) high-performance analytical hardware into a verified analysis pipeline
 
 ### University of British Columbia, Vancouver BC — Bioscience IT Specialist
 
 February 2011 - August 2020
 
-* Software Development Project Management - neuroseq.ca
-* High-throughput sequencing analysis for pathogenic mutation and biomarker
-discovery with Whole Exome and Whole Genome sequencing data in seizure
-and parkinsonian disorders. Data analysis in the Westgrid HPC environment
-* Pedigree (linkage, segregation) and population-based (association)
-analysis experience to lend statistical support to candidate gene
-discoveries
-* Publication history of software used in both clinical and research
-environments leading to both diagnoses and gene discoveries
-University of British Columbia, Vancouver BC — Bioinformatics
-Software Developer
-April 2007 - February 2011
-* Perl/MySQL developer for thegpm.org - a site for protein identification
-with tandem mass spectrometry data
-* Implemented database replication infrastructure
+- Software Development Project Management - neuroseq.ca
+- High-throughput sequencing analysis for pathogenic mutation and biomarker discovery with Whole Exome and Whole Genome sequencing data in seizure and parkinsonian disorders. Data analysis in the Westgrid HPC environment
+- Pedigree (linkage, segregation) and population-based (association) analysis experience to lend statistical support to candidate gene discoveries
+- Publication history of software used in both clinical and research environments leading to both diagnoses and gene discoveries University of British Columbia, Vancouver BC — Bioinformatics Software Developer April 2007 - February 2011
+- Perl/MySQL developer for thegpm.org - a site for protein identification with tandem mass spectrometry data
+- Implemented database replication infrastructure
 
 ### B.C. Centre for Disease Control, Vancouver BC — Surveillance Analyst
 
 July 2006 - April 2007
 
-* Data verification and report generation for Epidemiology Services
-* Gathered and verified data for use in both research, publication, and public reporting
+- Data verification and report generation for Epidemiology Services
+- Gathered and verified data for use in both research, publication, and public reporting
 
 ### Emory Genetics Laboratory, Emory University, Atlanta GA — Senior Desktop Consultant
 
 September 2003 - June 2006
 
-* Wrote and implemented policy during the initial CAP certification of EGL
-* Assisted in migration from a “homebrew” LIMS system to a commercial product
-* Developed, configured, and deployed Apache/MySQL/PHP software to assist the Newborn Screening Follow-up Program’s case tracking process from receipt through final resolution
+- Wrote and implemented policy during the initial CAP certification of EGL
+- Assisted in migration from a “homebrew” LIMS system to a commercial product
+- Developed, configured, and deployed Apache/MySQL/PHP software to assist the Newborn Screening Follow-up Program’s case tracking process from receipt through final resolution
 
 ## Education
 
@@ -76,96 +68,38 @@ September 2025 - PRESENT
 
 Supervisor: Wyeth W. Wasserman, Ph.D.
 
-
 ### Queen’s University, Kingston ON, Canada — B.Sc., Computer and Information Science
 
 September 1995 - May 2000
 
-
 ## Selected Publications
 
-Rodriguez Llorian E, Dragojlovic N, Campbell TM, Friedman JM, Osiovich H; **RAPIDOMICS
-Study**; Elliott AM, Lynd LD. “The effect of rapid exome sequencing on downstream health
-care utilization for infants with suspected genetic disorders in an intensive care unit.”
-Genet Med. 2022 Aug;24(8):1675-1683. doi: 10.1016/j.gim.2022.04.014. Epub 2022 May 27.
-Roston A, Evans D, Gill H, EPGEN Study, et al. “SETD1B-associated neurodevelopmental
-disorder” Journal of Medical Genetics 2021;58:196-204.
+Rodriguez Llorian E, Dragojlovic N, Campbell TM, Friedman JM, Osiovich H; **RAPIDOMICS Study**; Elliott AM, Lynd LD. “The effect of rapid exome sequencing on downstream health care utilization for infants with suspected genetic disorders in an intensive care unit.” Genet Med. 2022 Aug;24(8):1675-1683. doi: 10.1016/j.gim.2022.04.014. Epub 2022 May 27. Roston A, Evans D, Gill H, EPGEN Study, et al. “SETD1B-associated neurodevelopmental disorder” Journal of Medical Genetics 2021;58:196-204.
 
-Nygaard HB, Erson-Omay EZ, Wu X, Kent BA, Bernales CQ, **Evans DM**, Farrer MJ, Vilariño-Güell
-C, Strittmatter SM. “Whole-Exome Sequencing of an Exceptional Longevity Cohort.” J
-Gerontol A Biol Sci Med Sci. 2019 Aug 16;74(9):1386-1390. doi: 10.1093/gerona/gly098.
+Nygaard HB, Erson-Omay EZ, Wu X, Kent BA, Bernales CQ, **Evans DM**, Farrer MJ, Vilariño-Güell C, Strittmatter SM. “Whole-Exome Sequencing of an Exceptional Longevity Cohort.” J Gerontol A Biol Sci Med Sci. 2019 Aug 16;74(9):1386-1390. doi: 10.1093/gerona/gly098.
 
-Elliott AM, du Souich C, Lehman A, Guella I, **Evans DM**, Candido T, Tooman L, Armstrong L,
-Clarke L, Gibson W, Gill H, Lavoie PM, Lewis S, McKinnon ML, Nikkel SM, Patel M, Solimano
-A, Synnes A, Ting J, van Allen M, Christilaw J, Farrer MJ, Friedman JM, Osiovich H.
-“RAPIDOMICS: rapid genome-wide sequencing in a neonatal intensive care unit-successes and
-challenges.“ Eur J Pediatr. 2019 Jun 7. doi: 10.1007/s00431-019-03399-4
+Elliott AM, du Souich C, Lehman A, Guella I, **Evans DM**, Candido T, Tooman L, Armstrong L, Clarke L, Gibson W, Gill H, Lavoie PM, Lewis S, McKinnon ML, Nikkel SM, Patel M, Solimano A, Synnes A, Ting J, van Allen M, Christilaw J, Farrer MJ, Friedman JM, Osiovich H. “RAPIDOMICS: rapid genome-wide sequencing in a neonatal intensive care unit-successes and challenges.“ Eur J Pediatr. 2019 Jun 7. doi: 10.1007/s00431-019-03399-4
 
-Demos M, Guella I, DeGuzman C, McKenzie MB, Buerki SE, **Evans DM**, Toyota EB, Boelman C, Huh
-LL, Datta A, Michoulas A, Selby K, Bjornson BH, Horvath G, Lopez-Rangel E, van Karnebeek
-CDM, Salvarinova R, Slade E, Eydoux P, Adam S, Van Allen MI, Nelson TN, Bolbocean C,
-Connolly MB, Farrer MJ. “Diagnostic Yield and Treatment Impact of Targeted Exome
-Sequencing in Early-Onset Epilepsy.” Front Neurol. 2019 May 21;10:434. doi:
-10.3389/fneur.2019.00434
+Demos M, Guella I, DeGuzman C, McKenzie MB, Buerki SE, **Evans DM**, Toyota EB, Boelman C, Huh LL, Datta A, Michoulas A, Selby K, Bjornson BH, Horvath G, Lopez-Rangel E, van Karnebeek CDM, Salvarinova R, Slade E, Eydoux P, Adam S, Van Allen MI, Nelson TN, Bolbocean C, Connolly MB, Farrer MJ. “Diagnostic Yield and Treatment Impact of Targeted Exome Sequencing in Early-Onset Epilepsy.” Front Neurol. 2019 May 21;10:434. doi: 10.3389/fneur.2019.00434
 
-Lichtenstein ML, Dwosh E, Roy Chowdhury A, Farrer MJ, McKenzie MB, Guella I, **Evans DM**,
-Nygaard HB, Shewchuk JR, Hayden S, Barton JJS, Feldman HH. “Neurobehavioral
-characterization of adult-onset Alexander disease: A family study.” Neurol Clin Pract.
-2017 Oct;7(5):425-429. doi: 10.1212/CPJ.0000000000000356.
+Lichtenstein ML, Dwosh E, Roy Chowdhury A, Farrer MJ, McKenzie MB, Guella I, **Evans DM**, Nygaard HB, Shewchuk JR, Hayden S, Barton JJS, Feldman HH. “Neurobehavioral characterization of adult-onset Alexander disease: A family study.” Neurol Clin Pract. 2017 Oct;7(5):425-429. doi: 10.1212/CPJ.0000000000000356.
 
-Wilbur C, Buerki SE, Guella I, Toyota EB, **Evans DM**, McKenzie MB, Datta A, Michoulas A,
-Adam S, Van Allen MI, Nelson TN, Farrer MJ, Connolly MB, Demos M. “An Infant With Epilepsy
-and Recurrent Hemiplegia due to Compound Heterozygous Variants in ATP1A2.” Pediatr Neurol.
-2017 Oct;75:87-90. doi: 10.1016/j.pediatrneurol.2017.06.003
+Wilbur C, Buerki SE, Guella I, Toyota EB, **Evans DM**, McKenzie MB, Datta A, Michoulas A, Adam S, Van Allen MI, Nelson TN, Farrer MJ, Connolly MB, Demos M. “An Infant With Epilepsy and Recurrent Hemiplegia due to Compound Heterozygous Variants in ATP1A2.” Pediatr Neurol. 2017 Oct;75:87-90. doi: 10.1016/j.pediatrneurol.2017.06.003
 
-Guella I, McKenzie MB, **Evans DM**, Buerki SE, Toyota EB, Van Allen MI; Epilepsy Genomics
-Study, Suri M, Elmslie F; Deciphering Developmental Disorders Study, Simon MEH, van Gassen
-KLI, Héron D, Keren B, Nava C, Connolly MB, Demos M, Farrer MJ. “De Novo Mutations in
-YWHAG Cause Early-Onset Epilepsy.“ Am J Hum Genet. 2017 Aug 3;101(2):300-310. doi:
-10.1016/j.ajhg.2017.07.004
+Guella I, McKenzie MB, **Evans DM**, Buerki SE, Toyota EB, Van Allen MI; Epilepsy Genomics Study, Suri M, Elmslie F; Deciphering Developmental Disorders Study, Simon MEH, van Gassen KLI, Héron D, Keren B, Nava C, Connolly MB, Demos M, Farrer MJ. “De Novo Mutations in YWHAG Cause Early-Onset Epilepsy.“ Am J Hum Genet. 2017 Aug 3;101(2):300-310. doi: 10.1016/j.ajhg.2017.07.004
 
-Lehman A, Thouta S, Mancini GMS, Naidu S, van Slegtenhorst M, McWalter K, Person R,
-Mwenifumbo J, Salvarinova R; CAUSES Study; **EPGEN Study**, Guella I, McKenzie MB, Datta A,
-Connolly MB, Kalkhoran SM, Poburko D, Friedman JM, Farrer MJ, Demos M, Desai S, Claydon T.
-“Loss-of-Function and Gain-of-Function Mutations in KCNQ5 Cause Intellectual Disability or
-Epileptic Encephalopathy.” Am J Hum Genet. 2017 Jul 6;101(1):65-74. doi:
-10.1016/j.ajhg.2017.05.016
+Lehman A, Thouta S, Mancini GMS, Naidu S, van Slegtenhorst M, McWalter K, Person R, Mwenifumbo J, Salvarinova R; CAUSES Study; **EPGEN Study**, Guella I, McKenzie MB, Datta A, Connolly MB, Kalkhoran SM, Poburko D, Friedman JM, Farrer MJ, Demos M, Desai S, Claydon T. “Loss-of-Function and Gain-of-Function Mutations in KCNQ5 Cause Intellectual Disability or Epileptic Encephalopathy.” Am J Hum Genet. 2017 Jul 6;101(1):65-74. doi: 10.1016/j.ajhg.2017.05.016
 
-Guella I, Huh L, McKenzie MB, Toyota EB, Bebin EM, Thompson ML, Cooper GM, **Evans DM**,
-Buerki SE, Adam S, Van Allen MI, Nelson TN, Connolly MB, Farrer MJ, Demos M. “De novo
-FGF12 mutation in 2 patients with neonatal-onset epilepsy.” Neurol Genet. 2016 Nov
-10;2(6):e120.
+Guella I, Huh L, McKenzie MB, Toyota EB, Bebin EM, Thompson ML, Cooper GM, **Evans DM**, Buerki SE, Adam S, Van Allen MI, Nelson TN, Connolly MB, Farrer MJ, Demos M. “De novo FGF12 mutation in 2 patients with neonatal-onset epilepsy.” Neurol Genet. 2016 Nov 10;2(6):e120.
 
-Guella I, **Evans DM**, Szu-Tu C, Nosova E, Bortnick SF; SNCA Cognition Study Group, Goldman
-JG, Dalrymple-Alford JC, Geurtsen GJ, Litvan I, Ross OA, Middleton LT, Parkkinen L, Farrer
-MJ. “α-synuclein genetic variability: A biomarker for dementia in Parkinson disease.” Ann
-Neurol. 2016 Jun;79(6):991-9. doi: 10.1002/ana.24664
+Guella I, **Evans DM**, Szu-Tu C, Nosova E, Bortnick SF; SNCA Cognition Study Group, Goldman JG, Dalrymple-Alford JC, Geurtsen GJ, Litvan I, Ross OA, Middleton LT, Parkkinen L, Farrer MJ. “α-synuclein genetic variability: A biomarker for dementia in Parkinson disease.” Ann Neurol. 2016 Jun;79(6):991-9. doi: 10.1002/ana.24664
 
-Steele JC, Guella I, Szu-Tu C, Lin MK, Thompson C, **Evans DM**, Sherman HE, Vilariño-Güell C,
-Gwinn K, Morris H, Dickson DW, Farrer MJ. “Defining neurodegeneration on Guam by targeted
-genomic sequencing.” Ann Neurol. 2015;77(3):458-468. doi:10.1002/ana.24346
+Steele JC, Guella I, Szu-Tu C, Lin MK, Thompson C, **Evans DM**, Sherman HE, Vilariño-Güell C, Gwinn K, Morris H, Dickson DW, Farrer MJ. “Defining neurodegeneration on Guam by targeted genomic sequencing.” Ann Neurol. 2015;77(3):458-468. doi:10.1002/ana.24346
 
-Vilariño-Güell C, Rajput A, Milnerwood AJ, Shah B, Szu-Tu C, Trinh J, Yu I, Encarnacion M,
-Munsie LN, Tapia L, Gustavsson EK, Chou P, Tatarnikov I, **Evans DM**, Pishotta FT, Volta M,
-Beccano-Kelly D, Thompson C, Lin MK, Sherman HE, Han HJ, Guenther BL, Wasserman WW,
-Bernard V, Ross CJ, Appel-Cresswell S, Stoessl AJ, Robinson CA, Dickson DW, Ross OA,
-Wszolek ZK, Aasly JO, Wu RM, Hentati F, Gibson RA, McPherson PS, Girard M, Rajput M,
-Rajput AH, Farrer MJ. “DNAJC13 mutations in Parkinson disease.” Hum Mol Genet. 2014 Apr
-1;23(7):1794-801. doi: 10.1093/hmg/ddt570
+Vilariño-Güell C, Rajput A, Milnerwood AJ, Shah B, Szu-Tu C, Trinh J, Yu I, Encarnacion M, Munsie LN, Tapia L, Gustavsson EK, Chou P, Tatarnikov I, **Evans DM**, Pishotta FT, Volta M, Beccano-Kelly D, Thompson C, Lin MK, Sherman HE, Han HJ, Guenther BL, Wasserman WW, Bernard V, Ross CJ, Appel-Cresswell S, Stoessl AJ, Robinson CA, Dickson DW, Ross OA, Wszolek ZK, Aasly JO, Wu RM, Hentati F, Gibson RA, McPherson PS, Girard M, Rajput M, Rajput AH, Farrer MJ. “DNAJC13 mutations in Parkinson disease.” Hum Mol Genet. 2014 Apr 1;23(7):1794-801. doi: 10.1093/hmg/ddt570
 
-Vilariño-Güell C, Wider C, Ross OA, Dachsel JC, Kachergus JM, Lincoln SJ, Soto-Ortolaza
-AI, Cobb SA, Wilhoite GJ, Bacon JA, Behrouz B, Melrose HL, Hentati E, Puschmann A, **Evans
-DM**, Conibear E, Wasserman WW, Aasly JO, Burkhard PR, Djaldetti R, Ghika J, Hentati F,
-Krygowska-Wajs A, Lynch T, Melamed E, Rajput A, Rajput AH, Solida A, Wu RM, Uitti RJ,
-Wszolek ZK, Vingerhoets F, Farrer MJ. “VPS35 mutations in Parkinson disease.” Am J Hum
-Genet. 2011 Jul 15;89(1):162-7. doi: 10.1016/j.ajhg.2011.06.001.
+Vilariño-Güell C, Wider C, Ross OA, Dachsel JC, Kachergus JM, Lincoln SJ, Soto-Ortolaza AI, Cobb SA, Wilhoite GJ, Bacon JA, Behrouz B, Melrose HL, Hentati E, Puschmann A, **Evans DM**, Conibear E, Wasserman WW, Aasly JO, Burkhard PR, Djaldetti R, Ghika J, Hentati F, Krygowska-Wajs A, Lynch T, Melamed E, Rajput A, Rajput AH, Solida A, Wu RM, Uitti RJ, Wszolek ZK, Vingerhoets F, Farrer MJ. “VPS35 mutations in Parkinson disease.” Am J Hum Genet. 2011 Jul 15;89(1):162-7. doi: 10.1016/j.ajhg.2011.06.001.
 
-Zhang CC, Rogalski JC, **Evans DM**, Klockenbusch C, Beavis RC, Kast J. “In silico protein
-interaction analysis using the global proteome machine database.” J Proteome Res. 2011 Feb
-4;10(2):656-68. doi: 10.1021/pr1008652.
+Zhang CC, Rogalski JC, **Evans DM**, Klockenbusch C, Beavis RC, Kast J. “In silico protein interaction analysis using the global proteome machine database.” J Proteome Res. 2011 Feb 4;10(2):656-68. doi: 10.1021/pr1008652.
 
-Walsh GM, Lin S, **Evans DM**, Khosrovi-Eghbal A, Beavis RC, Kast J. “Implementation of a data
-repository-driven approach for targeted proteomics experiments by multiple reaction
-monitoring.” J Proteomics. 2009 Jul 21;72(5):838-52. doi: 10.1016/j.jprot.2008.11.015.
-Epub 2008 Dec 6
-
+Walsh GM, Lin S, **Evans DM**, Khosrovi-Eghbal A, Beavis RC, Kast J. “Implementation of a data repository-driven approach for targeted proteomics experiments by multiple reaction monitoring.” J Proteomics. 2009 Jul 21;72(5):838-52. doi: 10.1016/j.jprot.2008.11.015. Epub 2008 Dec 6
