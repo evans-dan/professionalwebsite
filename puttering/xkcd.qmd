@@ -1,0 +1,9 @@
+---
+title: "XKCD"
+author: "Dan Evans"
+description: \"A webcomic of romance, sarcasm, math, and language\". Randall Munroe is equal parts wordsmith, illustrator, philospher, absurdist. And geek. Actually, mostly geek.
+categories: Webcomic
+image: https://xkcd.com/favicon.ico
+---
+
+Link: [https://xkcd.com/](https://xkcd.com/)

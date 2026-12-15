@@ -4,6 +4,7 @@ project:
 
 website:
   title: "Dan Evans"
+  favicon: images/favicon.ico
   navbar:
     background: primary
     search: true
@@ -11,13 +12,26 @@ website:
       - href: index.qmd
         text: Home
       - CV.qmd
-      - courses.qmd
+      - sidebar:courses
+        courses.qmd
+      - href: puttering.qmd
+        text: Puttering
+
     right:
       - href: https://www.github.com/evans-dan
         text: GitHub
         icon: github
       - href:  https://www.ncbi.nlm.nih.gov/myncbi/daniel.evans.5/bibliography/public/
         text: "![](images/pubmed-dark.png){height=20px}"
+  sidebar:
+  - id: courses
+    title: "Courses"
+    style: "docked"
+    background: light
+    collapse-level: 2
+    contents:
+      - courses-previous.qmd
+      - courses-current.qmd
 
 format:
   html:

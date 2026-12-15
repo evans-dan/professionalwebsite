@@ -1,0 +1,12 @@
+---
+title: "Current Courses"
+date-modified: 2026-12-14
+---
+
+## Current Courses (Fall 2026)
+
+| Course Code | Course Title | More Info |
+| --- | --- | --- |
+| CPSC423 | Natural Language Processing | [Course catalogue](https://vancouver.calendar.ubc.ca/course-descriptions/courses/cpscv-423-natural-language-processing) |
+| STAT545B | Exploratory Data Analysis II | [Course website](https://ubc-stat.github.io/stat545/) |
+

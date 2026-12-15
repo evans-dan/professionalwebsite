@@ -1,0 +1,9 @@
+---
+title: "Semantle"
+author: "Dan Evans"
+description: Wordle meets "hotter or colder" but with the meaning of the word, not the spelling, and infinite guesses.
+categories: Distraction
+image: https://semantle.com/favicon.ico
+---
+
+Link: <https://semantle.com/>

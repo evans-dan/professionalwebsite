@@ -1,0 +1,10 @@
+---
+title: "Universal Paperclips"
+author: "Dan Evans"
+categories: Distraction
+description: A great illustration of exponential growth based on turning the entire universe into paperclips. It's not Cookie Clicker, I promise.
+image: https://www.decisionproblem.com/paperclips/title.png
+---
+
+
+Link: [https://www.decisionproblem.com/paperclips/](https://www.decisionproblem.com/paperclips/)

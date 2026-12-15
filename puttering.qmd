@@ -1,0 +1,14 @@
+---
+title: "Puttering"
+author: "Dan Evans"
+listing:
+  contents: puttering
+---
+
+## Looking for some links to fill a few spare moments?
+
+Look no further. This is a few links regarding some quality time-wasting, with some kind of weird mathematical/computational bent.
+
+**N.B.** I did not write *any* of these. I just enjoy them.
+
+---

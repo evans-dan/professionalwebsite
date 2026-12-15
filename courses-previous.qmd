@@ -1,0 +1,14 @@
+---
+title: "Previous Courses at UBC"
+date-modified: 2026-12-14
+---
+
+## Previous Courses
+
+| Course Code | Course Title | More Info |
+| --- | --- | --- |
+| MEDG520 | Advanced Human Molecular Genetics (Fall 2025) | [Course syllabus](https://med-fom-medgen.sites.olt.ubc.ca/files/2026/08/MEDG520-syllabus-2026W.pdf) |
+| MEDG530 | Human Genetics (Winter 2025) | [Course syllabus](https://med-fom-medgen.sites.olt.ubc.ca/files/2025/12/MEDG530_syllabus_2026_FINAL1.pdf) |
+| STAT545A | Exploratory Data Analysis (Fall 2026) | [Course website](https://ubc-stat.github.io/stat545/) |
+
+
